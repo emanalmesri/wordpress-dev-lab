@@ -1,0 +1,30 @@
+/*
+Theme Name: Blocksy Child
+Description: Child Theme for WordPress Dev Lab
+Author: Developer
+Template: blocksy
+Version: 1.0.0
+*/
+
+#scroll-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #2563eb;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 9999;
+    display: none;
+}
+
+#scroll-top.visible {
+    display: block;
+}
+
+#scroll-top:hover {
+    background-color: #1e40af;
+}
